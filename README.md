@@ -69,18 +69,6 @@ Estou sempre buscando aprimorar meus conhecimentos, desenvolver novas habilidade
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight"/>
-
-</div>
-
----
-
 ## 🎯 Atualmente
 
 - 🎓 Cursando Análise e Desenvolvimento de Sistemas no IFPR — Campus Paranaguá (5º período).
